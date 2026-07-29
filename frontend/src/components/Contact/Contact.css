@@ -1,0 +1,196 @@
+.contact-section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.contact-subtitle {
+  text-align: center;
+  margin: -2.5rem auto 3.5rem;
+  max-width: 600px;
+  color: var(--muted-foreground);
+  font-size: 1.1rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 3rem;
+  align-items: start;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.info-icon {
+  font-size: 1.75rem;
+  color: var(--accent);
+  background: var(--accent-bg);
+  width: 55px;
+  height: 55px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.info-card h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.05em;
+}
+
+.info-card a, .info-card span {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--foreground);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.info-card a:hover {
+  color: var(--accent);
+}
+
+.social-links-container {
+  margin-top: 1.5rem;
+}
+
+.social-links-container h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--foreground);
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon-wrapper {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  width: 45px;
+  height: 45px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.social-icon-wrapper.github:hover {
+  background: #24292e;
+  color: white;
+  border-color: #24292e;
+  box-shadow: 0 4px 14px 0 rgba(36, 41, 46, 0.4);
+}
+
+.social-icon-wrapper.linkedin:hover {
+  background: #0077b5;
+  color: white;
+  border-color: #0077b5;
+  box-shadow: 0 4px 14px 0 rgba(0, 119, 181, 0.4);
+}
+
+/* Map Card */
+.map-card {
+  padding: 0.5rem;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.map-card iframe {
+  filter: grayscale(1) invert(0.9) contrast(1.1);
+  transition: filter var(--transition-normal);
+}
+
+/* Reset map filters in light theme */
+html[data-theme="light"] .map-card iframe {
+  filter: none;
+}
+
+/* Contact Form styling */
+.contact-form {
+  padding: 2.5rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--foreground);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.form-group input, .form-group textarea {
+  background: var(--muted);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  border-color: var(--accent);
+  background: var(--card);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+}
+
+.form-status-alert {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-status-alert.success {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.form-status-alert.error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

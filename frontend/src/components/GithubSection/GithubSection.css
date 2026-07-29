@@ -1,0 +1,299 @@
+.github-section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.github-subtitle {
+  text-align: center;
+  margin: -2.5rem auto 3.5rem;
+  max-width: 600px;
+  color: var(--muted-foreground);
+  font-size: 1.1rem;
+}
+
+.github-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+  align-items: start;
+}
+
+/* Profile card */
+.github-profile-card {
+  padding: 2.25rem;
+  text-align: left;
+}
+
+.profile-header-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.github-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  border: 3px solid var(--accent);
+}
+
+.github-profile-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--foreground);
+}
+
+.github-handle {
+  font-size: 0.9rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.github-handle:hover {
+  text-decoration: underline;
+}
+
+.github-bio {
+  font-size: 0.9rem;
+  color: var(--muted-foreground);
+  margin-top: 0.75rem;
+  line-height: 1.5;
+}
+
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-box {
+  background: var(--muted);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.stat-box svg {
+  font-size: 1.15rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.stat-box h4 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+  margin: 0 0 0.25rem;
+  letter-spacing: 0.05em;
+}
+
+.stat-box span {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--foreground);
+}
+
+.github-profile-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all var(--transition-fast);
+}
+
+.github-profile-link:hover {
+  background: var(--foreground);
+  color: var(--background);
+}
+
+/* Repos grid */
+.github-repos-col {
+  text-align: left;
+}
+
+.github-repos-col h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.repos-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.repo-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 180px;
+}
+
+.repo-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  transition: all var(--transition-fast);
+}
+
+.repo-header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.repo-header-info h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.repo-header-info a {
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.repo-header-info a:hover {
+  color: var(--accent);
+}
+
+.repo-lang-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--secondary);
+  background: rgba(168, 85, 247, 0.1);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.repo-description {
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+  flex-grow: 1;
+}
+
+.repo-footer-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+}
+
+.repo-footer-stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* Contribution Chart Card */
+.github-chart-card {
+  padding: 2.25rem;
+  text-align: left;
+}
+
+.github-chart-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+.github-chart-wrapper {
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.github-chart-img {
+  max-width: 100%;
+  height: auto;
+  filter: invert(0.8) hue-rotate(180deg);
+}
+
+/* Error card fallbacks */
+.error-card {
+  padding: 4rem 2rem;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.github-error-icon {
+  font-size: 4rem;
+  color: var(--muted-foreground);
+  margin-bottom: 1.5rem;
+}
+
+.github-error-icon + h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.github-error-icon + h3 + p {
+  color: var(--muted-foreground);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.github-btn-link {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background var(--transition-fast);
+}
+
+.github-btn-link:hover {
+  background: var(--primary-hover);
+}
+
+@media (max-width: 992px) {
+  .github-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .profile-header-info {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .profile-header-info {
+    flex-direction: column;
+    text-align: center;
+  }
+}

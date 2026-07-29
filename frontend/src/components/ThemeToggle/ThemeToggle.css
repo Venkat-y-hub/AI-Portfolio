@@ -1,0 +1,35 @@
+.theme-toggle-btn {
+  background: var(--muted);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.theme-toggle-btn:hover {
+  background: var(--border);
+  transform: scale(1.05);
+}
+
+.toggle-icon {
+  font-size: 1.1rem;
+  transition: transform var(--transition-normal), color var(--transition-fast);
+}
+
+.toggle-icon.sun {
+  color: #fbbf24;
+}
+
+.toggle-icon.moon {
+  color: #6366f1;
+}
+
+.theme-toggle-btn:hover .toggle-icon {
+  transform: rotate(20deg);
+}

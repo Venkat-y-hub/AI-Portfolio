@@ -1,0 +1,4 @@
+INSERT INTO projects (title, description, image_url, technologies, github_url, live_url) VALUES 
+('Personal AI Assistant', 'An AI-powered voice assistant capable of scheduling meetings, answering questions, and controlling smart home devices.', 'https://picsum.photos/id/1/400/300', 'Python, OpenAI API, FastAPI', 'https://github.com/example/ai-assistant', 'https://example.com/ai-assistant'),
+('E-commerce Platform', 'A fully responsive e-commerce platform with search functionality, cart management, and payment gateway integration.', 'https://picsum.photos/id/2/400/300', 'React, Node.js, MongoDB', 'https://github.com/example/e-commerce', 'https://example.com/e-commerce'),
+('Developer Portfolio', 'A beautiful and dynamic portfolio website to showcase developer projects, skills, and certifications.', 'https://picsum.photos/id/3/400/300', 'React, Vite, CSS, FastAPI', 'https://github.com/example/portfolio', 'https://example.com/portfolio');

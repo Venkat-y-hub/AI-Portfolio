@@ -1,0 +1,24 @@
+.featured-projects-section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.featured-subtitle {
+  text-align: center;
+  max-width: 600px;
+  margin: -2.5rem auto 3.5rem;
+  color: var(--muted-foreground);
+  font-size: 1.1rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.view-all-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+}
